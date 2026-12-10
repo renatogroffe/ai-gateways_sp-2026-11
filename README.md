@@ -21,7 +21,7 @@ Número de participantes: **40 pessoas**
 
 Link do evento (inscrições): [**Sympla**](https://www.sympla.com.br/evento/meetup-engenharia-de-software-na-era-da-ia-gratuito-e-presencial-sao-paulo-sp/3642327)
 
-Local: **Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
+Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco de Andrade Filho, 379 - Santo Amaro - São Paulo/SP - CEP 04757-000**
 
 Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
