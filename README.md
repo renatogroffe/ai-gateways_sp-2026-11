@@ -28,3 +28,10 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
 Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio para que participássemos como palestrantes neste evento.
+
+---
+
+![Renato e Milton palestrando 1](img/renato-milton-02.jpeg)
+
+![Renato e Milton palestrando 2](img/renato-milton-04.jpeg)
+
