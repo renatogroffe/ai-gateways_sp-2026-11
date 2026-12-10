@@ -15,7 +15,7 @@ Evento: **Tech Summit Agosto 2026 - 2a edição**
 
 Data: **04/08/2026 (terça-feira)**
 
-Tecnologias e tópicos abordados: **MCP, Inteligência Artificial, LLMs, GitHub Copilot, Visual Studio Code, Azure DevOps, GitHub, Kubernetes, Docker, Grafana, Docker Compose, .NET, NuGet, Microsoft Learn, draw.io, Excalidraw, Mermaid, Linux...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus, Langfuse...**
 
 Número de participantes: **40 pessoas**
 
