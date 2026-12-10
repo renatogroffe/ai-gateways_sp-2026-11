@@ -35,3 +35,8 @@ Deixo aqui meus agradecimentos ao **Prof. Atila Olivi (SENAI)** por todo o apoio
 
 ![Renato e Milton palestrando 2](img/renato-milton-04.jpeg)
 
+![Renato e Milton palestrando 3](img/renato-milton-06.jpeg)
+
+![Renato e Milton palestrando 4](img/renato-milton-07.jpeg)
+
+![Renato e Milton palestrando 5](img/renato-milton-08.jpeg)
